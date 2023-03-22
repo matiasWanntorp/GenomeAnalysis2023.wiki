@@ -2,6 +2,6 @@
 
 This is the home page :-)
 
-# Background
+## Background
 
-# Aim
+## Aim
