@@ -2,8 +2,8 @@
 
 1. [Project Plan](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/1.-Project-Plan)
 2. [Analysis](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/2.-Analysis)
-3. 
-4. 
+3. [Discussion](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/3.-Discussion)
+4. [Daily Log](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/4.-Daily-Log)
 
 
 # Background
