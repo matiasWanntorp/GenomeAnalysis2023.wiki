@@ -10,13 +10,13 @@
 
 The durian fruit (*Durio zibethinus*), known for it's distinctive odor and flavor, is a popular fruit in Southeast Asia. However, not much research has been done on the genetics of the fruit. In 2017, Teh et al. sequenced and assembled the durian genome for the first time. Moreover, they assembled the durian transcriptome and analysed metabolic pathways related to fruit ripening, something which is especially interesting from an economical and agricultural perspective. 
 
-Some obstacles are encountered in de novo genome assembly of durian. The plant is highly heterozygous, something which can cause many genome assemblers to produce a low quality assembly. The heterozygosity will cause the assemblers to identify different alleles as different alleles. As a consequence the assembler will position them at a different locus than where they actually belong. This issue can be dealt with in different ways. In the article by Teh et al. (2017) they used FALCON-unzip, which utilises phasing to counter issues introduced by heterozygosity. They also correct the assembly using Illumina reads.
+Some obstacles are encountered in de novo genome assembly of durian. The plant is highly heterozygous, something which can cause many genome assemblers to produce a low quality assembly. The heterozygosity will cause the assemblers to identify different alleles as different alleles. As a consequence the assembler will position them at a different locus than where they actually belong. This issue can be dealt with in different ways. In the article by Teh et al. (2017) they used FALCON-unzip, which utilises phasing to counter issues introduced by heterozygosity. The authors also polish the assembly with Arrow and correct the assembly using Illumina reads.
 
 # Aim
 
 In this project I will reproduce part of the analysis done in the article by Teh et al. (2017). The aim of the project is three-fold:
 1. The first goal is to produce a de novo genome assembly using CANU followed by Redundans to try and counter issues related to heterozygosity. The assembly will then be corrected using Illumina reads. 
-2. Secondly I will use RNA - data to analyse differential expression in different plant organs.
+2. Secondly I will use RNA-data to analyse differential expression in different plant organs.
 3. Finally, if time permits, I would like to try a second assembler (wtdbg) in order to be able to compare it with CANU. Moreover, the two assemblies should be evaluated using BUSCO.
 
 Due to time restrictions, only one chromosome will be used in the analysis. 
