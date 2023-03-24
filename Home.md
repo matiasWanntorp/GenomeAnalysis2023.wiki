@@ -8,7 +8,7 @@ Welcome to the wiki for my project in Genome Analysis 2023!
 4. [Daily Log](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/4.-Daily-Log)
 
 
-# Background
+# Introduction
 
 The durian fruit (*Durio zibethinus*), known for it's distinctive odor and flavor, is a popular fruit in Southeast Asia. However, not much research has been done on the genetics of the fruit. In 2017, Teh et al. sequenced and assembled the durian genome for the first time. Moreover, they assembled the durian transcriptome and analysed metabolic pathways related to fruit ripening, something which is especially interesting from an economical and agricultural perspective. 
 
