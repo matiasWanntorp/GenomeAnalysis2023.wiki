@@ -34,6 +34,7 @@ unassembled:  7452 sequences, total length 46354512 bp.
 [UNITIGGING/CONSENSUS]
 
 Found, in version 2, after consensus generation:
+
 contigs:      930 sequences, total length 37014830 bp (including 19 repeats of total length 261236 bp).
 
 bubbles:      445 sequences, total length 8155868 bp.
