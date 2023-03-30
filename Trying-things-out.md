@@ -1,4 +1,4 @@
-#### This page contains some analysis I did simply to try things out and experiment a bit. 
+This page contains some analysis I did simply to try things out and experiment a bit. 
 
 ### Useless things I did
 
