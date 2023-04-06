@@ -3,7 +3,7 @@ This page contains some analysis I did simply to try things out and experiment a
 
 ### Experimental CANU assemblies
 
-I estimated the genome size using k-mers (28.5 mBP) but in the official analysis I didn't use this genome size. Instead I used the size of scaffold 06 as found on NCBI in the hopes of producing a better assembly. However, before I realized that i could simply look on NCBI to fins a more accurate genome size I ran two genome assemblies using CANU. The first one used the following command:
+I estimated the genome size using k-mers (28.5 mBP) but in the official analysis I didn't use this genome size. Instead I used the size of scaffold 06 as found on NCBI in the hopes of producing a better assembly. However, before I realized that i could simply look on NCBI to find a more accurate genome size I ran two genome assemblies using CANU. The first one used the following command:
 
 ```
 canu -p canu_assembly -d $OUTPUT maxThreads=4 genomeSize=28.5m -pacbio-raw $INPUT
