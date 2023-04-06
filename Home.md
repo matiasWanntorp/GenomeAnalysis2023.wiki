@@ -17,8 +17,8 @@ Some obstacles are encountered in de novo genome assembly of durian. The plant i
 # Aim
 
 In this project I will reproduce part of the analysis done in the article by Teh et al. (2017). The aim of the project is three-fold:
-1. The first goal is to produce a de novo genome assembly using CANU followed by Redundans to try and counter issues related to heterozygosity. The assembly will then be corrected using Illumina reads. 
+1. The first goal is to produce a de novo genome assembly using [CANU](https://github.com/marbl/canu) followed by [Redundans](https://github.com/Gabaldonlab/redundans) to try and counter issues related to heterozygosity. The assembly will then be corrected using Illumina reads and [Pilon](https://github.com/broadinstitute/pilon). 
 2. Secondly I will use RNA-data to analyse differential expression in different plant organs.
-3. Finally, if time permits, I would like to try a second assembler (wtdbg) in order to be able to compare it with CANU. Moreover, the two assemblies should be evaluated using BUSCO.
+3. Finally, if time permits, I would like to try a second assembler ([wtdbg2](https://github.com/ruanjue/wtdbg2)) in order to be able to compare it with CANU. Moreover, the two assemblies should be evaluated using [BUSCO](https://github.com/WenchaoLin/BUSCO-Mod).
 
 Due to time restrictions, only one chromosome will be used in the analysis. 
