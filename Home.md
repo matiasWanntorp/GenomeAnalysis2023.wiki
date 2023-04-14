@@ -2,6 +2,8 @@ Welcome to the wiki for my project in Genome Analysis 2023!
 
 <img src=https://user-images.githubusercontent.com/119075087/226954613-c9abb51d-3fa4-4e81-8a2b-e1b536fad3e5.png  width="200" height="200">
 
+This wiki contains everything related to my project in Genome Analysis spring 2023. The project plan contains my workflows, schedules and data management. The analysis section is a walkthrough of each step in my analysis, including all code that was used and the most important results. The Report is a comprehensive summary presenting background information, 
+
 1. [Project Plan](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/1.-Project-Plan)
 2. [Analysis](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/2.-Analysis)
 3. [Discussion](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/3.-Discussion)
