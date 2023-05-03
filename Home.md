@@ -8,7 +8,7 @@ Here you will find everything related to my project in Genome Analysis Spring of
 
 1. [Project Plan](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/1.-Project-Plan)
 2. [Analysis](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/2.-Analysis)
-3. [Report](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/3.-Discussion)
+3. [Results and Discussion](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/3.-Discussion)
 4. [Daily Log](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/4.-Daily-Log)
 5. [References and software versions used](https://github.com/matiasWanntorp/GenomeAnalysis2023/wiki/5.-References-and-software-versions-used)
 
