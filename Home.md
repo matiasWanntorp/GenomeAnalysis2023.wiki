@@ -1,6 +1,6 @@
 Welcome to the wiki for my project in Genome Analysis 2023!
 
-Here you will find everything related to my project in Genome Analysis Spring of 2023. The **Project plan** contains my workflow, schedule and data management plan. The **Analysis** section contains a detailed walkthrough of each step in my analysis including all code that was used and the most important results. The **Report** is a comprehensive summary of the entire project, presenting all important aspects of the project but omitting used code and commands.
+Here you will find everything related to my project in Genome Analysis Spring of 2023. The **Project plan** contains my workflow, schedule and data management plan. The **Analysis** section contains a detailed walkthrough of each step in my analysis including all code that was used and the most important results. The results are discussed in the **results and Discussion** section. 
 
 <img src=https://user-images.githubusercontent.com/119075087/226954613-c9abb51d-3fa4-4e81-8a2b-e1b536fad3e5.png  width="200" height="200">
 
